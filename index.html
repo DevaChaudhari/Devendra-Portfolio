@@ -323,7 +323,7 @@ footer{padding:36px 0 48px;color:var(--faint);font-size:14px}
       <div class="stat"><b>2+ years</b><span>building and shipping AI applications</span></div>
       <div class="stat"><b>4+</b><span>client AI deployments as a freelancer</span></div>
       <div class="stat"><b>2</b><span>Microsoft Azure AI certifications</span></div>
-      <div class="stat"><b>9.13/10</b><span>undergraduate CGPA in Computer Science</span></div>
+      <div class="stat"><b>9.13/10</b><span>undergraduate CGPA in Computer Engineering</span></div>
     </div>
   </div>
 </div>
@@ -411,11 +411,11 @@ footer{padding:36px 0 48px;color:var(--faint);font-size:14px}
           <h3>Machine Learning Intern</h3>
           <div class="org">E Cell IIT Hyderabad</div>
           <ul class="bul">
-            <li>Built and evaluated models in Python, TensorFlow and scikit learn to predict seasonal flu vaccine uptake, <b>achieving a ROC AUC of 0.84</b> on real healthcare data.</li>
-            <li>Benchmarked Logistic Regression, Random Forest and ensemble methods with cross validation and hyperparameter tuning.</li>
-            <li>Handled class imbalance and feature selection, <b>improving F1 by about 12%</b> on skewed data.</li>
+            <li>Built a Logistic Regression classifier in Python and scikit learn to predict H1N1 flu vaccine uptake from a survey of about 26,700 respondents and 34 predictors.</li>
+            <li><b>Achieved 84% accuracy</b> on the held out test set (86% on training), showing the model generalised without overfitting.</li>
+            <li>Tuned the decision threshold with the KS statistic, <b>raising recall from 0.45 to 0.72</b> and F1 from 0.56 to 0.61.</li>
           </ul>
-          <div class="tags"><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">scikit learn</span><span class="tag">Model evaluation</span></div>
+          <div class="tags"><span class="tag">Python</span><span class="tag">scikit learn</span><span class="tag">Logistic Regression</span><span class="tag">Model evaluation</span></div>
         </div>
       </article>
 
@@ -447,9 +447,20 @@ footer{padding:36px 0 48px;color:var(--faint);font-size:14px}
             <li>Three interfaces over one pipeline: a <b>FastAPI</b> REST API, an <b>A2A</b> server and an <b>MCP</b> server, so other agents can call it as a tool.</li>
             <li><b>LangSmith</b> tracing for every agent decision and LLM call.</li>
             <li>Containerised with Docker, Kubernetes manifests, deployed on <b>Google Cloud Run</b> with Cloud Build CI/CD, and covered by an offline pytest suite.</li>
+            <li>Also deployed on <b>AWS</b> with Amazon ECR, ECS (Fargate) behind an Application Load Balancer, CloudFront, Amplify and IAM.</li>
           </ul>
-          <div class="tags"><span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">Playwright</span><span class="tag">Groq</span><span class="tag">FastAPI</span><span class="tag">MCP</span><span class="tag">A2A</span><span class="tag">LangSmith</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Cloud Run</span></div>
+          <div class="tags"><span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">Playwright</span><span class="tag">Groq</span><span class="tag">FastAPI</span><span class="tag">MCP</span><span class="tag">A2A</span><span class="tag">LangSmith</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Cloud Run</span><span class="tag">AWS</span></div>
         </div>
+      </article>
+
+      <article class="card project reveal">
+        <div class="p-top"><span class="p-label">Deep learning</span><span class="p-date">Oct 2026 to Nov 2026</span></div>
+        <h3>CIFAR-10 Image Classification with CNNs</h3>
+        <p>Built and tuned convolutional neural networks in PyTorch to classify CIFAR-10 images grouped into 5 imbalanced classes.</p>
+        <ul class="bul">
+          <li>Improved test accuracy from <b>74.4% to 75.5%</b>, with clearly better recall on the smaller classes.</li>
+        </ul>
+        <div class="tags"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">CNN</span><span class="tag">Computer vision</span></div>
       </article>
 
       <article class="card project reveal">
@@ -540,21 +551,20 @@ footer{padding:36px 0 48px;color:var(--faint);font-size:14px}
         <span class="honour">★ Go Beyond Excellence Scholarship</span>
       </div>
       <div class="card edu reveal">
-        <h3>Bachelor of Engineering in Computer Science</h3>
+        <h3>Bachelor of Engineering in Computer Engineering</h3>
         <div class="org">Savitribai Phule Pune University, India</div>
         <div class="meta">Feb 2021 to Jun 2024</div>
-        <p>Graduated with a CGPA of 9.13 out of 10.</p>
+        <p>Graduated with a CGPA of 9.13 out of 10, First Class with Distinction, from Dr. D. Y. Patil Institute of Technology, Pimpri.</p>
         <span class="honour">★ CGPA 9.13 / 10</span>
       </div>
     </div>
     <div class="certs">
-      <div class="card cert reveal"><span class="seal">AI 102</span><div><b>Microsoft Certified: Azure AI Engineer Associate</b><span>Microsoft · Aug 2025</span></div></div>
+      <div class="card cert reveal"><span class="seal">AI 102</span><div><b>Microsoft Certified: Azure AI Engineer Associate</b><span>Microsoft · Aug 2025 · renewed Jun 2026</span></div></div>
       <div class="card cert reveal"><span class="seal">AI 900</span><div><b>Microsoft Certified: Azure AI Fundamentals</b><span>Microsoft · Aug 2025</span></div></div>
       <div class="card cert reveal"><span class="seal">ML</span><div><b>Machine Learning</b><span>E Cell IIT Hyderabad · 2023</span></div></div>
       <div class="card cert reveal"><span class="seal">PY</span><div><b>Python Programming</b><span>Infosys · Sep 2023</span></div></div>
       <div class="card cert reveal"><span class="seal">CONF</span><div><b>ICATIA 24 Conference Presenter</b><span>Protean Tech Services · May 2024</span></div></div>
-      <div class="card cert reveal"><span class="seal">EDC</span><div><b>Problem Solving and Ideation Workshop</b><span>Entrepreneurship Development, Startup and Innovation Cell · Nov 2021</span></div></div>
-    </div>
+          </div>
   </div>
 </section>
 
