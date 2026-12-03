@@ -321,7 +321,7 @@ footer{padding:36px 0 48px;color:var(--faint);font-size:14px}
 
     <div class="stats reveal">
       <div class="stat"><b>2+ years</b><span>building and shipping AI applications</span></div>
-      <div class="stat"><b>4+</b><span>client AI deployments as a freelancer</span></div>
+      <div class="stat"><b>1</b><span>published book chapter with Cambridge Scholars Publishing</span></div>
       <div class="stat"><b>2</b><span>Microsoft Azure AI certifications</span></div>
       <div class="stat"><b>9.13/10</b><span>undergraduate CGPA in Computer Engineering</span></div>
     </div>
@@ -365,11 +365,14 @@ footer{padding:36px 0 48px;color:var(--faint);font-size:14px}
           <h3>AI Developer Intern <span class="badge-now">CURRENT</span></h3>
           <div class="org">ExpertEase AI</div>
           <ul class="bul">
-            <li>Contributing to <b>AI agent development</b> at an Adelaide company that builds conversational AI agents for businesses.</li>
-            <li>Working on applied research into <b>autonomous agent operations</b>, prototyping and evaluating agent frameworks and language models with a focus on reliability and latency.</li>
-            <li>Building in Python within the engineering team using Git based workflows and code review.</li>
+            <li>Work on ExpertEase AI's platform for <b>chat and voice AI agents</b>, helping improve how the agents perform for real users and businesses.</li>
+            <li>Implement an <b>agent harness for autonomous operations</b>, setting up how the AI agent plans tasks, calls tools, manages context and runs workflows end to end.</li>
+            <li>Evaluate <b>self hosted LLMs on AWS</b> inside the harness, testing latency and reliability to choose the right models for production.</li>
+            <li>Investigate and resolve issues across the agent platform, including real time voice responses, LLM integration errors, website knowledge ingestion and dashboard behaviour, then retest each fix.</li>
+            <li>Support the migration of the voice AI platform to a new telephony provider, working with the engineering team on call handling and integration.</li>
+            <li>Work across Python backend services and a React frontend, using Git based workflows on feature branches.</li>
           </ul>
-          <div class="tags"><span class="tag">Python</span><span class="tag">AI Agents</span><span class="tag">LLMs</span><span class="tag">Agent evaluation</span></div>
+          <div class="tags"><span class="tag">Python</span><span class="tag">AI Agents</span><span class="tag">Voice AI</span><span class="tag">LLMs</span><span class="tag">Agent evaluation</span><span class="tag">AWS</span><span class="tag">React</span></div>
         </div>
       </article>
 
@@ -379,11 +382,11 @@ footer{padding:36px 0 48px;color:var(--faint);font-size:14px}
           <h3>AI Engineer</h3>
           <div class="org">Freelance</div>
           <ul class="bul">
-            <li>Developed and deployed generative AI applications including RAG chatbots, autonomous agent systems and AI powered automation with LangChain, LangGraph, FastAPI and Python, <b>reducing average client workflow time by about 35%</b>.</li>
-            <li>Engineered agent workflows with Model Context Protocol (MCP) and Agent to Agent (A2A) communication, <b>cutting cross agent integration time by about 50%</b> compared with custom REST approaches.</li>
+            <li>Developed and deployed generative AI applications including RAG chatbots, autonomous agent systems and AI powered automation with LangChain, LangGraph, FastAPI and Python.</li>
+            <li>Engineered agent workflows with Model Context Protocol (MCP) and Agent to Agent (A2A) communication in place of custom REST integrations.</li>
             <li>Built AI platforms integrating vector databases, embeddings, semantic search and web tools for real time retrieval and task execution across <b>4+ client deployments</b>.</li>
-            <li>Designed production ready backend services and REST APIs with <b>under 200 ms median response latency</b>.</li>
-            <li>Deployed and monitored solutions with Docker, Microsoft Azure, GitHub and LangSmith, <b>reducing debugging overhead by about 40%</b> through structured tracing.</li>
+            <li>Designed production ready backend services and REST APIs for AI applications across cloud environments.</li>
+            <li>Deployed and monitored solutions with Docker, Microsoft Azure, GitHub and LangSmith, with structured tracing for debugging and observability.</li>
           </ul>
           <div class="tags"><span class="tag">LangGraph</span><span class="tag">LangChain</span><span class="tag">MCP</span><span class="tag">A2A</span><span class="tag">FastAPI</span><span class="tag">RAG</span><span class="tag">Docker</span><span class="tag">Azure</span><span class="tag">LangSmith</span></div>
         </div>
@@ -396,8 +399,8 @@ footer{padding:36px 0 48px;color:var(--faint);font-size:14px}
           <div class="org">L&amp;T Technology Services</div>
           <ul class="bul">
             <li>Engineered enterprise cloud applications on Microsoft Azure using Virtual Machines, App Services, Azure SQL Database and Azure AI services.</li>
-            <li>Architected a Data Access Layer with Entity Framework Core, <b>reducing backend data retrieval time by about 30%</b> across 3+ modules.</li>
-            <li>Optimised SQL Server with stored procedures, complex queries and indexed schemas, <b>cutting average query time by about 45%</b>.</li>
+            <li>Architected a Data Access Layer with Entity Framework Core, speeding up backend data retrieval across 3+ modules.</li>
+            <li>Optimised SQL Server with stored procedures, complex queries and indexed schemas, cutting query time on high volume transactional data.</li>
             <li>Implemented CI/CD pipelines in Azure DevOps, <b>saving about 4 hours of manual effort per release</b>.</li>
             <li>Completed advanced Microsoft Azure training in generative AI, NLP, machine learning and computer vision.</li>
           </ul>
@@ -461,11 +464,29 @@ footer{padding:36px 0 48px;color:var(--faint);font-size:14px}
           <li>Improved test accuracy from <b>74.4% to 75.5%</b>, with clearly better recall on the smaller classes.</li>
         </ul>
         <div class="tags"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">CNN</span><span class="tag">Computer vision</span></div>
+        <div class="p-links">
+          <a class="btn btn-ghost btn-sm" href="https://github.com/DevaChaudhari/cifar10-cnn-image-classification" target="_blank" rel="noopener">GitHub repository</a>
+        </div>
+      </article>
+
+      <article class="card project reveal">
+        <div class="p-top"><span class="p-label">ML API</span><span class="p-date">Jul 2026</span></div>
+        <h3>Insurance Premium Prediction API</h3>
+        <p>A machine learning API that predicts an insurance premium category (Low, Medium or High) from health, financial and demographic inputs, built the way a production service would be.</p>
+        <ul class="bul">
+          <li>FastAPI backend with Pydantic v2 schemas for strict input validation and computed features (BMI, lifestyle risk, age group and city tier).</li>
+          <li>scikit learn multi class model that returns a category, a confidence score and the full class probabilities.</li>
+          <li>Containerised with Docker, with a health check endpoint and Swagger documentation.</li>
+        </ul>
+        <div class="tags"><span class="tag">FastAPI</span><span class="tag">Pydantic</span><span class="tag">scikit learn</span><span class="tag">Docker</span></div>
+        <div class="p-links">
+          <a class="btn btn-ghost btn-sm" href="https://github.com/DevaChaudhari/insurance-premium-prediction-fastapi" target="_blank" rel="noopener">GitHub repository</a>
+        </div>
       </article>
 
       <article class="card project reveal">
         <div class="p-top"><span class="p-label">Autonomous agent</span><span class="p-date">Mar 2026</span></div>
-        <h3>ProjectPilot AI (OmniAgent)</h3>
+        <h3>ProjectPilot AI</h3>
         <p>An autonomous project building agent. Give it a project idea and tech stack, and a LangGraph workflow plans the work, generates a runnable starter application with README and setup steps, packages it as a zip and can push it straight to GitHub.</p>
         <ul class="bul">
           <li>FastAPI backend with structured models and a Streamlit interface for generation and GitHub upload.</li>
@@ -509,6 +530,7 @@ footer{padding:36px 0 48px;color:var(--faint);font-size:14px}
         <p>Deep learning system for real time vehicle detection, classification and congestion analysis from traffic video, designed for scalable smart traffic management. This work became a published book chapter with Cambridge Scholars Publishing.</p>
         <div class="tags"><span class="tag">YOLOv3</span><span class="tag">OpenCV</span><span class="tag">Python</span><span class="tag">Deep learning</span></div>
         <div class="p-links">
+          <a class="btn btn-ghost btn-sm" href="https://github.com/DevaChaudhari/A-Real-Time-Vehicle-Counting-System-for-Detecting-Traffic-Surveillance" target="_blank" rel="noopener">GitHub repository</a>
           <a class="btn btn-ghost btn-sm" href="#research">Read about the publication</a>
         </div>
       </article>
@@ -525,11 +547,11 @@ footer{padding:36px 0 48px;color:var(--faint);font-size:14px}
       <div class="card skill reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="4" cy="6" r="2"/><circle cx="20" cy="6" r="2"/><circle cx="4" cy="18" r="2"/><circle cx="20" cy="18" r="2"/><path d="m6 7 4 3M18 7l-4 3M6 17l4-3M18 17l-4-3"/></svg>Agentic AI</h3>
         <div class="chips"><span class="chip">LangGraph</span><span class="chip">LangChain</span><span class="chip">LangSmith</span><span class="chip">Model Context Protocol</span><span class="chip">Agent to Agent (A2A)</span><span class="chip">Tool calling</span><span class="chip">Agent orchestration</span><span class="chip">Prompt engineering</span><span class="chip">Agent evaluation</span></div></div>
       <div class="card skill reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18" cy="16" r="3"/><path d="m20.5 18.5 2 2"/></svg>LLMs and RAG</h3>
-        <div class="chips"><span class="chip">RAG pipelines</span><span class="chip">Embeddings</span><span class="chip">Vector search</span><span class="chip">FAISS</span><span class="chip">ChromaDB</span><span class="chip">Pinecone</span><span class="chip">Hugging Face</span><span class="chip">Azure OpenAI</span><span class="chip">Google Gemini</span><span class="chip">Groq</span><span class="chip">Ollama</span><span class="chip">Fine tuning</span></div></div>
+        <div class="chips"><span class="chip">RAG pipelines</span><span class="chip">Embeddings</span><span class="chip">Vector search</span><span class="chip">FAISS</span><span class="chip">Hugging Face</span><span class="chip">Azure OpenAI</span><span class="chip">Google Gemini</span><span class="chip">Groq</span><span class="chip">Ollama</span></div></div>
       <div class="card skill reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>Machine Learning</h3>
-        <div class="chips"><span class="chip">PyTorch</span><span class="chip">TensorFlow</span><span class="chip">scikit learn</span><span class="chip">Computer vision</span><span class="chip">NLP</span><span class="chip">OpenCV</span><span class="chip">Feature engineering</span><span class="chip">Model evaluation</span><span class="chip">Statistical learning</span></div></div>
+        <div class="chips"><span class="chip">PyTorch</span><span class="chip">scikit learn</span><span class="chip">Computer vision</span><span class="chip">NLP</span><span class="chip">OpenCV</span><span class="chip">Feature engineering</span><span class="chip">Model evaluation</span><span class="chip">Statistical learning</span></div></div>
       <div class="card skill reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg>Backend and Data</h3>
-        <div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">C#</span><span class="chip">FastAPI</span><span class="chip">Flask</span><span class="chip">REST APIs</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">SQL Server</span><span class="chip">MySQL</span><span class="chip">Entity Framework Core</span><span class="chip">Streamlit</span><span class="chip">Playwright</span></div></div>
+        <div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">C#</span><span class="chip">FastAPI</span><span class="chip">Flask</span><span class="chip">REST APIs</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">SQL Server</span><span class="chip">Entity Framework Core</span><span class="chip">Streamlit</span><span class="chip">Playwright</span></div></div>
       <div class="card skill reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12 3.5 3.5 0 0 0 6 19z"/></svg>Cloud and DevOps</h3>
         <div class="chips"><span class="chip">Microsoft Azure</span><span class="chip">Azure AI Services</span><span class="chip">Azure AI Search</span><span class="chip">Azure DevOps</span><span class="chip">Google Cloud Run</span><span class="chip">Cloud Build</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">GitHub Actions</span><span class="chip">CI/CD</span></div></div>
       <div class="card skill reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>Tools and Practices</h3>
@@ -632,7 +654,7 @@ footer{padding:36px 0 48px;color:var(--faint);font-size:14px}
 <footer>
   <div class="wrap foot">
     <span>© <span id="yr">2026</span> Devendra Chaudhari</span>
-    <span>Last updated November 2026</span>
+    <span>Last updated December 2026</span>
   </div>
 </footer>
 
