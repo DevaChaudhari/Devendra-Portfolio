@@ -17,6 +17,7 @@ A single-file static site on GitHub Pages: no build step, no framework, no backe
 | `index.html` | The whole site: HTML, inline CSS and inline JavaScript |
 | `Devendra_Chaudhari_Resume.pdf` | Resume linked from the page |
 | `photo.jpg`, `image.webp` | Images used on the page |
+| `assets/projects/*.webp` | Cover images for the project cards |
 | `og-card.jpg` | Preview image for link sharing |
 | `docs/architecture.png`, `docs/architecture.svg` | Architecture diagram |
 
